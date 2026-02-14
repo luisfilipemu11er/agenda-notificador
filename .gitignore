@@ -1,0 +1,14 @@
+# Google Credentials
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller logic
+build/
+*.spec
+
+# Logs
+*.log
