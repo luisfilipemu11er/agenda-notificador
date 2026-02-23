@@ -12,3 +12,9 @@ build/
 
 # Logs
 *.log
+
+# Environments
+.venv/
+
+# Build
+dist/

@@ -4,11 +4,11 @@ Utilitário diário para monitoramento do Google Agenda com alertas visuais e so
 
 ## Funcionalidades
 
+- **Dashboard Interativo**: Uma interface moderna com contadores de eventos, lista detalhada de horários e status dos compromissos.
 - **Monitoramento Multi-Agenda**: Verifica simultaneamente todas as agendas conectadas à sua conta Google.
-- **Alertas de Voz**: Utiliza síntese de voz (TTS) para anunciar os próximos eventos, mantendo você informado sem precisar olhar para a tela.
-- **Notificações Não-Bloqueantes**: Alertas visuais aparecem empilhados no canto direito da tela, garantindo que não interrompam seu trabalho atual.
-- **Função Soneca**: Adie lembretes rapidamente por 5 minutos com um único clique.
-- **Otimizado para Equipes**: Trata eventos compartilhados de forma inteligente, garantindo que todas as partes relevantes sejam notificadas, mesmo se os eventos forem duplicados entre agendas.
+- **Alertas de Voz**: Utiliza síntese de voz (TTS) para anunciar os próximos eventos.
+- **Notificações Não-Bloqueantes**: Alertas visuais aparecem empilhados no canto direito da tela.
+- **Função Soneca**: Adie lembretes rapidamente por 5 minutos.
 
 ## Requisitos
 
